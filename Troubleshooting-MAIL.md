@@ -1,5 +1,61 @@
 LES RESOURCES UTILISEES SONT
 
+EXPLIQUER le fonctionnement du mail (architecture, format, protocoles)
+service de transport utilisé + explication complète d'un envoi de mail
+
+
+Fonctionnement du Mail :
+
+Le système de messagerie électronique (mail) est basé sur une architecture client-serveur. Voici une explication simple et structurée du fonctionnement du mail, en mettant en avant les principaux composants, le format des messages, et les protocoles utilisés.
+
+Composants du Système de Messagerie :
+
+Utilisateur (Client) : L'utilisateur interagit avec un client de messagerie (comme Outlook, Thunderbird, ou un client webmail) pour composer, envoyer, recevoir et lire des e-mails.
+
+Serveur de Messagerie (Mail Server) : Les serveurs de messagerie stockent, transmettent, et gèrent les e-mails. Il y a deux types principaux :
+
+Serveur SMTP (Simple Mail Transfer Protocol) : Responsable de l'envoi des e-mails.
+
+Serveur IMAP (Internet Message Access Protocol) ou POP3 (Post Office Protocol) : Permet aux utilisateurs de récupérer leurs e-mails.
+
+Format des Messages :
+
+Enveloppe : Contient les informations de routage (adresse de l'expéditeur, destinataire, etc.) qui sont utilisées par les serveurs de messagerie pour acheminer le message.
+
+Corps du Message : Contient le contenu réel du message, y compris le texte, les pièces jointes, etc.
+
+Protocoles Utilisés :
+
+SMTP (Simple Mail Transfer Protocol) : Utilisé pour l'envoi des e-mails entre les serveurs de messagerie. Il fonctionne de manière asynchrone.
+
+IMAP (Internet Message Access Protocol) : Permet aux utilisateurs de récupérer et de gérer leurs e-mails stockés sur le serveur. Il permet de consulter les messages sans les télécharger.
+
+POP3 (Post Office Protocol) : Permet également de récupérer les e-mails, mais les télécharge sur l'appareil de l'utilisateur. Ils sont généralement supprimés du serveur après le téléchargement.
+
+Envoi d'un E-mail (SMTP) :
+
+Étape 1 : L'utilisateur compose un e-mail dans son client de messagerie.
+
+Étape 2 : Lorsqu'il clique sur "Envoyer", le client de messagerie communique avec le serveur SMTP de l'expéditeur.
+
+Étape 3 : Le serveur SMTP de l'expéditeur vérifie l'adresse du destinataire et transfère le message au serveur SMTP du destinataire.
+
+Étape 4 : Le serveur SMTP du destinataire stocke le message dans la boîte aux lettres du destinataire.
+
+Étape 5 : Le destinataire peut récupérer le message via IMAP ou POP3.
+
+Réception d'un E-mail (IMAP ou POP3) :
+
+Étape 1 : Le client de messagerie du destinataire communique avec le serveur IMAP ou POP3.
+
+Étape 2 : Pour IMAP, le client peut voir les en-têtes des messages sans les télécharger. Pour POP3, le client télécharge les e-mails sur son appareil.
+
+Étape 3 : Une fois l'e-mail récupéré, le client de messagerie peut le stocker localement, permettant à l'utilisateur de lire les messages hors ligne.
+
+Étape 4 : Les e-mails restent sur le serveur (IMAP) ou sont supprimés après le téléchargement (POP3), selon la configuration.
+
+Cela résume de manière simplifiée le fonctionnement du système de messagerie électronique, en mettant en lumière les principales étapes de l'envoi et de la réception d'un e-mail.
+
 ## 1 er Scénario :
 <img width="369" alt="image" src="https://github.com/NoppeHugo/HE202323_T205/assets/61213088/3bd24152-96b5-406d-b9f1-7394c216118a">
 <img width="437" alt="image" src="https://github.com/NoppeHugo/HE202323_T205/assets/61213088/fdd84fd0-558e-41c1-a6c7-108e6693ffe4">
