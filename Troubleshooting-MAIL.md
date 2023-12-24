@@ -87,3 +87,16 @@ On peut constater que les mails ont bien étés reçus
 <img width="369" alt="image" src="https://github.com/NoppeHugo/HE202323_T205/assets/61213088/055e4aed-6a65-44c2-8ccb-d1e8ff9ce917">
 <img width="382" alt="image" src="https://github.com/NoppeHugo/HE202323_T205/assets/61213088/3193c4db-dfb6-43bf-b24d-a2cbf8a622d3">
 
+Port 110 (POP3) :
+
+Dovecot écoute sur le port 110 pour le protocole POP3.
+POP3 est un protocole qui permet aux clients de télécharger des e-mails depuis le serveur de messagerie vers leur propre appareil.
+Lorsqu'un client de messagerie utilise POP3 pour récupérer des e-mails, il se connecte au serveur Dovecot sur le port 110.
+Port 143 (IMAP) :
+
+
+## 2 ème Scénario
+Dovecot écoute sur le port 143 pour le protocole IMAP.
+IMAP est un protocole qui permet aux clients de messagerie de consulter et de manipuler des messages directement sur le serveur sans les télécharger.
+Lorsqu'un client de messagerie utilise IMAP, il se connecte au serveur Dovecot sur le port 143.
+
