@@ -96,7 +96,38 @@ Port 143 (IMAP) :
 
 
 ## 2 ème Scénario
+
+Requête IMAP client-1
+<img width="371" alt="image" src="https://github.com/NoppeHugo/HE202323_T205/assets/61213088/fb9915e9-483b-4962-b8c5-6261cf6cf2f8">
+<img width="930" alt="image" src="https://github.com/NoppeHugo/HE202323_T205/assets/61213088/36725ec9-0327-423b-a8c4-c97c8b314eab">
+
+
+
+Requête IMAP client-2
+<img width="370" alt="image" src="https://github.com/NoppeHugo/HE202323_T205/assets/61213088/2a90e397-eb58-40d4-aa9e-821bdde0acb2">
+<img width="932" alt="image" src="https://github.com/NoppeHugo/HE202323_T205/assets/61213088/18801650-64dc-479f-ae1b-c76a9726446a">
+
+
+Netstat =nltpu
+<img width="372" alt="image" src="https://github.com/NoppeHugo/HE202323_T205/assets/61213088/90773f6d-6a29-4b52-8927-1c1965793fc0">
+
+
+Erreur regarder logs
+/var/log/dovecot.log
+Permission denied
+<img width="774" alt="image" src="https://github.com/NoppeHugo/HE202323_T205/assets/61213088/bae1e0e6-6ddc-4f20-b4ca-6d13798567ff">
+
+Regarder fichier
+<img width="512" alt="image" src="https://github.com/NoppeHugo/HE202323_T205/assets/61213088/39def67c-dd6b-4bc1-aa0c-0a609e437807">
+
+Corriger Main.cf
+avec mail_privileged_group = mail
+<img width="355" alt="image" src="https://github.com/NoppeHugo/HE202323_T205/assets/61213088/981c1980-db61-444c-8932-d4f04ce8e6b8">
+
+
+
 Dovecot écoute sur le port 143 pour le protocole IMAP.
 IMAP est un protocole qui permet aux clients de messagerie de consulter et de manipuler des messages directement sur le serveur sans les télécharger.
 Lorsqu'un client de messagerie utilise IMAP, il se connecte au serveur Dovecot sur le port 143.
+
 
