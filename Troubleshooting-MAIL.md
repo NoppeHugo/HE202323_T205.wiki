@@ -67,7 +67,7 @@ Nous allons maintenant envoyer un mail grace au protocole SMTP.
 <img width="369" alt="image" src="https://github.com/NoppeHugo/HE202323_T205/assets/61213088/3bd24152-96b5-406d-b9f1-7394c216118a">
 <img width="437" alt="image" src="https://github.com/NoppeHugo/HE202323_T205/assets/61213088/fdd84fd0-558e-41c1-a6c7-108e6693ffe4">
 
-**Envoi du mail avec le client 1 vers tutu@formation.lab : **
+**Envoi du mail avec le client 1 vers tutu : **
 
 <img width="691" alt="image" src="https://github.com/NoppeHugo/HE202323_T205/assets/61213088/36aa6b88-458e-432c-b175-12900be5326a">
 
@@ -75,7 +75,7 @@ Nous allons maintenant envoyer un mail grace au protocole SMTP.
 
 Le client-1 a initié une requête SMTP sur le port 25, débutant par l'envoi d'un HELO au serveur après l'établissement de la connexion via un three-way handshake TCP. Une fois la connexion établie, le serveur a renvoyé un code de confirmation, permettant ainsi au client de poursuivre sa requête en spécifiant l'expéditeur (MAIL FROM:). Cette commande a été acceptée. Cependant, lors de la tentative d'indication du destinataire (RCPT TO:), le serveur a répondu par un message d'erreur signalant un problème de permission.
 
-**Pour le client2 vers toto@formation.lab : **
+**Pour le client2 vers toto : **
 
 <img width="703" alt="image" src="https://github.com/NoppeHugo/HE202323_T205/assets/61213088/8e6c296e-24f1-4e42-af79-7c989b09cbba">
 
@@ -104,20 +104,23 @@ Le fichier de configuration accepte les requêtes du réseau 182.168.0.0 /24 alo
 
 <img width="917" alt="image" src="https://github.com/NoppeHugo/HE202323_T205/assets/61213088/fc1d7430-c1f3-42a0-843d-4f0b81918dd6">
 
-**On peut constater que les mails ont bien étés reçus **
+**On peut constater que les mails ont bien étés reçus**
 
 <img width="369" alt="image" src="https://github.com/NoppeHugo/HE202323_T205/assets/61213088/055e4aed-6a65-44c2-8ccb-d1e8ff9ce917">
 
 <img width="382" alt="image" src="https://github.com/NoppeHugo/HE202323_T205/assets/61213088/3193c4db-dfb6-43bf-b24d-a2cbf8a622d3">
 
-Port 110 (POP3) :
+### Port 110 (POP3) :
 
 Dovecot écoute sur le port 110 pour le protocole POP3.
 POP3 est un protocole qui permet aux clients de télécharger des e-mails depuis le serveur de messagerie vers leur propre appareil.
 Lorsqu'un client de messagerie utilise POP3 pour récupérer des e-mails, il se connecte au serveur Dovecot sur le port 110.
 
-Port 143 (IMAP) :
+### Port 143 (IMAP) :
 
+Dovecot écoute sur le port 143 pour le protocole IMAP.
+IMAP (Internet Message Access Protocol) est un protocole de messagerie qui permet aux clients de visualiser et de gérer les e-mails directement sur le serveur de messagerie, sans les télécharger sur leur appareil.
+Lorsqu'un client de messagerie utilise IMAP, il se connecte au serveur Dovecot sur le port 143 pour accéder aux boîtes aux lettres et aux messages stockés sur le serveur.
 
 
 ## 2 ème Scénario
