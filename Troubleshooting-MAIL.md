@@ -125,47 +125,61 @@ IMAP (Internet Message Access Protocol) est un protocole de messagerie qui perme
 Lorsqu'un client de messagerie utilise IMAP, il se connecte au serveur Dovecot sur le port 143 pour accéder aux boîtes aux lettres et aux messages stockés sur le serveur.
 
 
-## 2 ème Scénario
+# 2 ème Scénario
 
-Requête IMAP client-1
+
+
+**Requête IMAP client-1**
+
+Le client-2 démarre une requête IMAP pour récupéré les mail dans le INBOX de l'utilisateur choisi. Le serveur renvoie un message d'erreur interne et donc il faut regarder les messages logs du serveur pour confirmer la raison de ce problème.
+
 <img width="371" alt="image" src="https://github.com/NoppeHugo/HE202323_T205/assets/61213088/fb9915e9-483b-4962-b8c5-6261cf6cf2f8">
+
 <img width="930" alt="image" src="https://github.com/NoppeHugo/HE202323_T205/assets/61213088/36725ec9-0327-423b-a8c4-c97c8b314eab">
 
 
 
-Requête IMAP client-2
+**Requête IMAP client-2**
+Même constatation pour le client 2, nous devrons consulter nos logs.
+
 <img width="370" alt="image" src="https://github.com/NoppeHugo/HE202323_T205/assets/61213088/2a90e397-eb58-40d4-aa9e-821bdde0acb2">
+
 <img width="932" alt="image" src="https://github.com/NoppeHugo/HE202323_T205/assets/61213088/18801650-64dc-479f-ae1b-c76a9726446a">
 
+**Netstat -nltpu**
+Vérifions d'abbord que Dovecot a bien été démarré et écoute sur les bons ports.
 
-Netstat =nltpu
 <img width="372" alt="image" src="https://github.com/NoppeHugo/HE202323_T205/assets/61213088/90773f6d-6a29-4b52-8927-1c1965793fc0">
 
+Dovecot est démarré et écoute bien sur le port 110 et 143.
 
-Erreur regarder logs
-/var/log/dovecot.log
-Permission denied
+**Nous allons donc jeter un coup d'oeil aux logs :**
+Le répertoire se situe dans : /var/log/dovecot.log
+Nous pouvons voir que le problème se situe au niveau des permissions graçe à : **Permission denied**.
+
 <img width="774" alt="image" src="https://github.com/NoppeHugo/HE202323_T205/assets/61213088/bae1e0e6-6ddc-4f20-b4ca-6d13798567ff">
 
-Regarder fichier
+**Vérification du fichier dovecot.conf : **
+
 <img width="512" alt="image" src="https://github.com/NoppeHugo/HE202323_T205/assets/61213088/39def67c-dd6b-4bc1-aa0c-0a609e437807">
 
-Dovecot écoute sur le port 143 pour le protocole IMAP.
-IMAP est un protocole qui permet aux clients de messagerie de consulter et de manipuler des messages directement sur le serveur sans les télécharger.
-Lorsqu'un client de messagerie utilise IMAP, il se connecte au serveur Dovecot sur le port 143.
+
+Les deux clients peuvent envoyer des mails utilisant des requêtes SMTP, mais ne savent pas recevoir leurs mailsstockés sur le serveur. Le serveur est opérationnel, écoutant sur les ports 110 (POP) et 143 (IMAP), indiquant ainsi qu'il est correctement démarré. Cependant, il y'a un problème car le service n'a pas les autorisations nécessaires pour accéder au répertoire /var/mail, qui contient les courriels des utilisateurs.
 
 Correction du fichier dovecot.conf : 
 
-avec mail_privileged_group = mail
+En ajoutant cette ligne :
+* **mail_privileged_group = mail**
+Nous donnons les permissions d'accès aux fichiers où sont stockés les mails.
+
 <img width="355" alt="image" src="https://github.com/NoppeHugo/HE202323_T205/assets/61213088/981c1980-db61-444c-8932-d4f04ce8e6b8">
 
 
-Vérifions que cela fonctionne après l'ajout de cette commande :
-Requête IMAP sur le client1:
+**Vérifions que cela fonctionne après l'ajout de cette commande :**
+**Requête IMAP sur le client1:**
+
 ![image](https://github.com/NoppeHugo/HE202323_T205/assets/61213088/2b521a3d-b255-4ca9-a395-ef9a23fc847d)
 
 
 Le client-1 a initié avec succès une requête IMAP sur le port 143 afin de récupérer le contenu de la boîte de réception (INBOX) de l'utilisateur. Contrairement à la tentative précédente, le serveur n'a pas renvoyé de message d'erreur cette fois-ci, mais a plutôt transmis les informations relatives à la boîte de réception de l'utilisateur. En résumé, la requête IMAP a été accomplie avec succès.
 
-
-***
