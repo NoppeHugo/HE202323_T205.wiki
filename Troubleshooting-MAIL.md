@@ -2,7 +2,15 @@
 
 Dans ce rapport je vous expliquerai la démarche que j'ai suivi pour la résolution des troubleshooting Mail dans le cadre du cours d'Administration systèmes et réseaux I. Je ferai également quelques rappels théoriques ou/et explications.
  
-LES RESOURCES UTILISEES SONT
+**Les resources utilisées sont :** Wireshark, GNS3, les labos fournis pour le troubleshooting*.
+
+**Quelques commandes utiles :** 
+* named -g (pour démarrer le résolver et le soa) 
+* dhcpd (pour démarrer le dhcp) 
+* postfix start, 
+* dovecot (pour démarrer les services postfix et dovecot sur le serveur mail).
+
+
 
 EXPLIQUER le fonctionnement du mail (architecture, format, protocoles)
 service de transport utilisé + explication complète d'un envoi de mail
@@ -38,15 +46,11 @@ POP3 (Post Office Protocol) : Permet également de récupérer les e-mails, mais
 
 Envoi d'un E-mail (SMTP) :
 
-Étape 1 : L'utilisateur compose un e-mail dans son client de messagerie.
-
-Étape 2 : Lorsqu'il clique sur "Envoyer", le client de messagerie communique avec le serveur SMTP de l'expéditeur.
-
-Étape 3 : Le serveur SMTP de l'expéditeur vérifie l'adresse du destinataire et transfère le message au serveur SMTP du destinataire.
-
-Étape 4 : Le serveur SMTP du destinataire stocke le message dans la boîte aux lettres du destinataire.
-
-Étape 5 : Le destinataire peut récupérer le message via IMAP ou POP3.
+1. L'utilisateur compose un e-mail dans son client de messagerie.
+2. Lorsqu'il clique sur "Envoyer", le client de messagerie communique avec le serveur SMTP de l'expéditeur.
+3. Le serveur SMTP de l'expéditeur vérifie l'adresse du destinataire et transfère le message au serveur SMTP du destinataire.
+4. Le serveur SMTP du destinataire stocke le message dans la boîte aux lettres du destinataire.
+5. Le destinataire peut récupérer le message via IMAP ou POP3.
 
 Réception d'un E-mail (IMAP ou POP3) :
 
