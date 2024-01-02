@@ -1,3 +1,4 @@
+
 LES RESOURCES UTILISEES SONT
 
 EXPLIQUER le fonctionnement du mail (architecture, format, protocoles)
@@ -120,14 +121,20 @@ Permission denied
 Regarder fichier
 <img width="512" alt="image" src="https://github.com/NoppeHugo/HE202323_T205/assets/61213088/39def67c-dd6b-4bc1-aa0c-0a609e437807">
 
-Corriger Main.cf
-avec mail_privileged_group = mail
-<img width="355" alt="image" src="https://github.com/NoppeHugo/HE202323_T205/assets/61213088/981c1980-db61-444c-8932-d4f04ce8e6b8">
-
-
-
 Dovecot écoute sur le port 143 pour le protocole IMAP.
 IMAP est un protocole qui permet aux clients de messagerie de consulter et de manipuler des messages directement sur le serveur sans les télécharger.
 Lorsqu'un client de messagerie utilise IMAP, il se connecte au serveur Dovecot sur le port 143.
 
+Correction du fichier dovecot.conf : 
+
+avec mail_privileged_group = mail
+<img width="355" alt="image" src="https://github.com/NoppeHugo/HE202323_T205/assets/61213088/981c1980-db61-444c-8932-d4f04ce8e6b8">
+
+
+Vérifions que cela fonctionne après l'ajout de cette commande :
+Requête IMAP sur le client1:
+![image](https://github.com/NoppeHugo/HE202323_T205/assets/61213088/2b521a3d-b255-4ca9-a395-ef9a23fc847d)
+
+
+Le client-1 a initié avec succès une requête IMAP sur le port 143 afin de récupérer le contenu de la boîte de réception (INBOX) de l'utilisateur. Contrairement à la tentative précédente, le serveur n'a pas renvoyé de message d'erreur cette fois-ci, mais a plutôt transmis les informations relatives à la boîte de réception de l'utilisateur. En résumé, la requête IMAP a été accomplie avec succès.
 
