@@ -65,6 +65,7 @@ Maintenant que le rappel théorique est fait nous pouvons passer à la résoluti
 Tout d'abbord nous démarrons les différents serveurs et services.
 Nous allons maintenant envoyer un mail grace au protocole SMTP.
 <img width="369" alt="image" src="https://github.com/NoppeHugo/HE202323_T205/assets/61213088/3bd24152-96b5-406d-b9f1-7394c216118a">
+
 <img width="437" alt="image" src="https://github.com/NoppeHugo/HE202323_T205/assets/61213088/fdd84fd0-558e-41c1-a6c7-108e6693ffe4">
 
 **Envoi du mail avec le client 1 vers tutu : **
