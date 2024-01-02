@@ -1,4 +1,8 @@
+Noppe Hugo L2 Administration systèmes et réseaux I 02/01/24
+***
 
+Dans ce rapport je vous expliquerai la démarche que j'ai suivi pour la résolution des troubleshooting Mail dans le cadre du cours d'Administration systèmes et réseaux I. Je ferai également quelques rappels théoriques ou/et explications.
+ 
 LES RESOURCES UTILISEES SONT
 
 EXPLIQUER le fonctionnement du mail (architecture, format, protocoles)
@@ -138,3 +142,5 @@ Requête IMAP sur le client1:
 
 Le client-1 a initié avec succès une requête IMAP sur le port 143 afin de récupérer le contenu de la boîte de réception (INBOX) de l'utilisateur. Contrairement à la tentative précédente, le serveur n'a pas renvoyé de message d'erreur cette fois-ci, mais a plutôt transmis les informations relatives à la boîte de réception de l'utilisateur. En résumé, la requête IMAP a été accomplie avec succès.
 
+
+***
