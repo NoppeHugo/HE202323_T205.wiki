@@ -45,5 +45,7 @@ Cette synthèse a exploré en détail les mécanismes avancés de TCP, assurant 
 
 bibliographie:
 https://fr.wikipedia.org/wiki/Transmission_Control_Protocol
+
 https://perso.univ-lyon1.fr/jean-patrick.gelas/img/tcp.pdf
+
 https://www.ietf.org/rfc/rfc793.txt (celui-ci que j'ai simplifié en demandant à chatgpt de sélectionner la matière intéressante à savoir concernant la fiabilité de transmission et la congestion)
