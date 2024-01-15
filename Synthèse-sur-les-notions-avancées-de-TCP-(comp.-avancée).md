@@ -5,7 +5,7 @@ Les mécanismes avancés de Transmission Control Protocol (TCP) importants pour 
 ## Mécanismes de Fiabilité de Transmission :
 ### Numérotation des Séquences :
 
-Chaque octet de données envoyé par TCP est minutieusement numéroté. Cette numérotation est cruciale pour reconstruire l'ordre des octets au niveau du récepteur, assurant ainsi une transmission correcte et fiable des données. Les numéros de séquence et d'acquittement (ACK) sont des éléments fondamentaux du protocole, permettant une communication bidirectionnelle.
+Chaque octet de données envoyé par TCP est minutieusement numéroté. Cette numérotation est cruciale pour reconstruire l'ordre des octets au niveau du récepteur, assurant ainsi une transmission correcte et fiable des données. Les numéros de séquence et d'acquittement (ACK) sont des éléments fondamentaux du protocole, permettant une communication dans les deux sens.
 
 ### Acquittements (ACK) :
 
